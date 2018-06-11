@@ -240,15 +240,15 @@ functions for getting data fields and layers to display in gui
 ***
 
 ### resources.py
+The icon that QGIS loads
 
 ***
 
 ### roundFunc.py
 the rounding function
+* decimalRound(toRound, numDec)
+  * function used to round numbers to a given decimal value
+  * params: toRound, numDec
+  * return: correctDec
 
 ***
-
-### unit_test
-* helperTests.py - tests for miscellanous functions (rounding, etc.)
-* statTests.py - tests for the statistical analysis functions whose results are displayed in the statistics tab
-* uniqueTests - tests for the functions in fs3Unique whose results are displayed in the unique tab
