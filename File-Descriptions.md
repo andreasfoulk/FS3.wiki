@@ -204,6 +204,38 @@ bash script to install FS3 to QGIS
 
 ### layerFieldGetter.py
 functions for getting data fields and layers to display in gui
+* LayerFieldGetter(object)
+  * getVectorLayers()
+    * get the current map layer loaded in to QGIS
+    * return: layerList
+  * getSingleLayer(layerName)
+    * returns a single vector layer
+    * params: layerName
+    * return layer
+  * getAllFields(layer)
+    * returns the name of all fields for a given layer
+    * params: layer
+    * fieldLists
+  * getNextField(layer, fieldName)
+    * get the next field to work with
+    * params: layer, fieldName
+    * return: field
+  * getPreviousField(layer, fieldName)
+    * get the previous field to work with
+    * params: layer, fieldName
+    * return: field
+  * getFieldType(layer, fieldName)
+    * returns the selected field type
+    * params: layer, fieldName
+    * return: field.typeName()
+  * getFieldLength(layer, fieldName)
+    * returns the length of the selected field
+    * params: layer, fieldName
+    * return: field.length()
+  * getFieldPrecision(layer, fieldName)
+    * return the precision for the selected field
+    * params: layer, fieldName
+    * return: field.precision()
 
 ***
 
