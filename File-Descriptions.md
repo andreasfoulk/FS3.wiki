@@ -1,11 +1,26 @@
 # File Descriptions
 
 ### .pylintrc
-pylint to run against the code to keep it in line with QGIS standards
+Pylint to run against the code to keep it in line with QGIS standards
 
 ***
 
 ### fs3.py
+Links the plugin to QGIS 
+* FS3Plugin(object)
+  * translation(self, stringToTranslate)
+    * gets the strings to translate using the QT translation API
+    * params: self, stringToTranslate
+    * return: QCoreApplication.translate()
+  * initGui(self)
+    * (required method) used by QGIS to make the icon and the menu items for the plugin
+    * params: self
+  * unload(self)
+    * (required method) used by QGIS to remove the plugin from the menu and toolbar
+    * params: self
+  * run(self)
+    * acts as the entry point to the main program by creating and running an instance of the window
+    * params: self
 
 ***
 
