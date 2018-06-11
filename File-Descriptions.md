@@ -107,6 +107,65 @@ opens the UI and runs the program
 
 ### fs3Stats.py
 functions for statistics tab
+* FS3NumericalStatistics(object)
+  * initialize(self, inputArray, percentileArray)
+    * runs all numerical analysis and stores outputs in class self variables
+    * params: self, inputArray, percentileArray
+  * roundNumericalStatistics(self, precision)
+    * rounds all numerical analysis to a given precision
+    * params: self, precision
+* FS3CharacterStatistics(object)
+  * initialize(self, inputArray, percentileArray)
+    * runs all character analysis and stores outputs in class self variables
+    * params: self, inputArray, percentileArray
+  * roundCharacterStatistics(self, precision)
+    * rounds all numerical analysis to a given precision
+    * params: self, precision
+
+* removeEmptyCells(inputArray)
+  * function used to remove empty cells from a list
+  * params: inputArray
+  * return: outputArray
+* itemCount(inputArray)
+  * function used to calculate the number of items in an array
+  * params: inputArray
+  * return: itemCountReturn
+* maxValue(inputArray)
+  * function used to calculate the maximum value of an array
+  * params: inputArray
+  * return: maxValueReturn
+* minValue(inputArray)
+  * function used to calculate the minimum value of an array
+  * params: inputArray
+  * return: minValueReturn
+* meanValue(inputArray)
+  * function used to calculate the mean value of an array
+  * params: inputArray
+  * return: meanValueReturn
+* medianValue(inputArray)
+  * function used to calculate the median value of an array
+  * params: inputArray
+  * return: medianValueReturn
+* modeValue(inputArray)
+  * function used to calculate the mode value of an array
+  * params: inputArray
+  * return: modeValueReturn
+* sumValue(inputArray)
+  * function used to calculate the sum of all values in an array
+  * params: inputArray
+  * return: sumValueReturn
+* stdDevValue(inputArray)
+  * function used to calculate the standard deviation of an array
+  * params: inputArray
+  * return: stdDevValueReturn
+* coeffVarValue(inputArray)
+  * function used to calculate the coefficient of variation of an array
+  * params: inputArray
+  * return: coeffVarReturn
+* percentileValues(inputArray, percentileArray)
+  * function used to calculate the percentiles of a given array
+  * params: inputArray, percentileArray
+  * return: percentiles
 
 ***
 
