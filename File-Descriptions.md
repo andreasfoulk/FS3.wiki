@@ -1,4 +1,3 @@
-# File Descriptions
 
 ### .pylintrc
 Pylint to run against the code to keep it in line with QGIS standards
