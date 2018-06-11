@@ -29,6 +29,11 @@ the graphical user interface
 
 ***
 
+### fs3Graphs.py
+TODO
+
+***
+
 ### fs3Run.py
 opens the UI and runs the program
 * FS3MainWindow(QMainWindow, FORM_CLASS)
@@ -184,6 +189,16 @@ functions for statistics tab
 
 ***
 
+### graphOptions.py
+TODO
+
+***
+
+### graphOptions.ui
+User interface for selecting and editing graph options
+
+***
+
 ### fs3Unique.py
 functions for the unique tab
 * FS3Uniqueness(object)
@@ -256,6 +271,11 @@ functions for getting data fields and layers to display in gui
 
 ### resources.py
 The icon that QGIS loads
+
+***
+
+### metadata.txt
+This is information pulled by QGIS that displays for FS3 in the plugin library
 
 ***
 
