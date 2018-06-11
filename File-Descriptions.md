@@ -171,6 +171,29 @@ functions for statistics tab
 
 ### fs3Unique.py
 functions for the unique tab
+* FS3Uniqueness(object)
+  * initialize(self, inputArray)
+    * initializes and sets all the class variables
+    * params: self, inputArray
+  * multiListHandler(self, inputArray)
+    * handles the instance where inputArray has more than one list
+    * params: self, inputArray
+    * return: returnArray
+  * roundUniqueness(seld, precision)
+    * round unique values to a given precision
+    * params: self, precision
+* uniqueValues(inputArray)
+  * return all instances of unique values
+  * params: inputArray
+  * return: valueList
+* uniqueNumberOccurances(inputArray)
+  * returns occurrence count of each unique value
+  * params: inputArray
+  * return: valueList
+* uniquePercent(inputArray, numItems)
+  * returns a percentage of occurrences for each unique value
+  * params: inputArray, numItems
+  * return: valueList
 
 ***
 
