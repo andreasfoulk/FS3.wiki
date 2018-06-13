@@ -9,11 +9,11 @@
    * The (.ts) file should then be created within the i18n directory.
    * Example .ts file 
 `<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE TS>
-<TS version="2.1" language="fr" sourcelanguage="en_US">
-<context>
-    <name>Dialog</name>
-    <message>
+    <!DOCTYPE TS>
+    <TS version="2.1" language="fr" sourcelanguage="en_US">
+    <context>
+        <name>Dialog</name>
+        <message>
         <location filename="../graphOptions.ui" line="14"/>
         <source>Dialog</source>
         <translation>Dialogue</translation>
