@@ -10,15 +10,6 @@
    * Example .ts file 
 `
     <?xml version="1.0" encoding="utf-8"?>
-    <!DOCTYPE TS>
-    <TS version="2.1" language="fr" sourcelanguage="en_US">
-    <context>
-        <name>Dialog</name>
-        <message>
-            <location filename="../graphOptions.ui" line="14"/>
-            <source>Dialog</source>
-            <translation>Dialogue</translation>
-        </message>
 `
 3. The .ts file can then be manually edited or using QT5 Linguist found in the Qt5-Dev-tools package
 
