@@ -9,7 +9,6 @@ FS3 (Field Stats for QGIS 3.X) is a simple statistics plugin developed by Orden 
 ### TODO
 * Unit tests currently not running
 * Additional Language support
-* Graph tab
 
 ### Unit Tests
 The unit tests can be run via command line using the following command:
